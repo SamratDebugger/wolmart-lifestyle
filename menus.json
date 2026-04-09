@@ -1,0 +1,57 @@
+[
+  {
+    "id": 0,
+    "category": "Fashion",
+    "link": "/fashion"
+  },
+  {
+    "id": 1,
+    "category": "Home & Garden",
+    "link": "/home-garden"
+  },
+  {
+    "id": 2,
+    "category": "Electronics",
+    "link": "/electronics"
+  },
+  {
+    "id": 3,
+    "category": "Furniture",
+    "link": "/furniture"
+  },
+  {
+    "id": 4,
+    "category": "Health & Beauty",
+    "link": "/health-beauty"
+  },
+  {
+    "id": 5,
+    "category": "Gift Ideas",
+    "link": "/gift-ideas"
+  },
+  {
+    "id": 6,
+    "category": "Toy & Games",
+    "link": "/toy-games"
+  },
+  {
+    "id": 7,
+    "category": "Cooking",
+    "link": "/cooking"
+  },
+  {
+    "id": 8,
+    "category": "Smart Phones",
+    "link": "/smart-phones"
+  },
+  {
+    "id": 9,
+    "category": "Cameras & Photo",
+    "link": "/cameras-photo"
+  },
+  {
+    "id": 10,
+    "category": "Accessories",
+    "link": "/accessories"
+  }
+]
