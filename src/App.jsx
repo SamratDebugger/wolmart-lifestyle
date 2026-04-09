@@ -7,6 +7,7 @@ import Blog from "./pages/Blog";
 import { ToastContainer } from "react-toastify";
 import Navbar from "./components/Navbar";
 import NotFound from "./pages/NotFound";
+import Dock from "./components/Dock";
 
 export default function App() {
   return (
@@ -21,6 +22,7 @@ export default function App() {
         <Route path="*" element={<NotFound />} />
       </Routes>
       <Footer />
+      <Dock />
     </>
   );
 }

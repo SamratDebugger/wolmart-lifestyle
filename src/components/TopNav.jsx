@@ -10,7 +10,7 @@ import Search from "./Search";
 
 export default function TopNav() {
   return (
-    <header className="bg-base-100 shadow-sm py-5">
+    <header className="bg-base-100 shadow-sm py-2">
       <div className="navbar  max-w-360 mx-auto gap-10 px-5">
         <div className="navbar-start w-full lg:w-auto">
           <div className="dropdown">
@@ -52,13 +52,13 @@ export default function TopNav() {
           <Search />
         </div>
         <div className="navbar-end w-auto">
-          <Link className="btn btn-ghost btn-square hover:btn-warning btn-lg">
+          <Link className="btn btn-ghost btn-square hover:btn-warning btn-lg max-md:hidden">
             <FaUser />
           </Link>
-          <Link className="btn btn-ghost btn-square hover:btn-warning btn-lg">
+          <Link className="btn btn-ghost btn-square hover:btn-warning btn-lg max-md:hidden">
             <FaRegHeart />
           </Link>
-          <Link className="btn btn-ghost btn-square hover:btn-warning btn-lg">
+          <Link className="btn btn-ghost btn-square hover:btn-warning btn-lg max-md:hidden">
             <FaBalanceScaleLeft />
           </Link>
           <button className="btn btn-ghost btn-square hover:btn-warning btn-lg">
